@@ -18,10 +18,11 @@ a{color:inherit;text-underline-offset:3px}
 .wrap{max-width:1200px;margin-inline:auto;padding-inline:max(20px,4vw)}
 
 header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:24px}
-.brand{display:flex;align-items:center;gap:16px;margin:0;font-size:28px}
+.brand{display:flex;align-items:center;gap:16px;margin:0;font-size:clamp(20px,6.4vw,28px)}
+.brand img{flex:none}
 .brand img,.file img{image-rendering:pixelated;box-shadow:var(--frame)}
 .key{
-	padding:8px 20px;font-size:24px;text-decoration:none;background:var(--slate);
+	flex:none;white-space:nowrap;padding:8px clamp(12px,4vw,20px);font-size:24px;text-decoration:none;background:var(--slate);
 	border-top:4px solid #46558a;border-bottom:5px solid #262f52;box-shadow:var(--frame);
 }
 .key:hover,nav a:hover{color:var(--yellow)}
